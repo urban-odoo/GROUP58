@@ -1,0 +1,10 @@
+{
+    "company": "Redox home",
+    "analyst": "Joe Abraham",
+    "date": "2025-08-05",
+    "revenue": 25000,
+    "profit": 3000,
+    "recommendations": [
+        "Consider increasing price to improve margins."
+    ]
+}

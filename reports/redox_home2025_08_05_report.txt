@@ -1,0 +1,47 @@
+Break-Even Analyzer and Profitability Calculator
+Generated on: 2025-08-05
+----------------------------------------
+Report for Redox home
+Analyst: Joe Abraham
+
+
+BREAK EVEN ANALYSIS REPORT----------------------------------------
+Break Even Unit (for products): 200.00
+Break-Even Revenue (for services or bundles): 10000.00
+
+PRICE ANALYSIS REPORT----------------------------------------
+Revenue                       : 25000.00
+Contribution Margin per Unit  : 10.00
+Break-Even Units              : 200.00
+Profit at Given Sales         : 3000.00
+Gross Profit Margin (%)       : 20.00
+Net Profit Margin (%)         : 10.00
+
+INVESTMENT ANALYSIS REPORT----------------------------------------
+Return on Investment (%): 500.00
+Payback Period: 1.00
+
+PROFITABILITY REPORT----------------------------------------
+Revenue             : 25000.00
+Variable Cost       : 20000.00
+Total Cost          : 22000.00
+Profit              : 3000.00
+Profit Margin (%)   : 12.00
+Break-Even Units    : 200.00
+
+SENSITIVITY ANALYSIS----------------------------------------
+Price -20%      | 40.0    | Profit: 3000.00
+Price -10%      | 45.0    | Profit: 3000.00
+Price +10%      | 55.00000000000001 | Profit: 3000.00
+Price +20%      | 60.0    | Profit: 3000.00
+Cost -20%       | 32.0    | Profit: 3000.00
+Cost -10%       | 36.0    | Profit: 3000.00
+Cost +10%       | 44.0    | Profit: 3000.00
+Cost +20%       | 48.0    | Profit: 3000.00
+Units -20%      | 400     | Profit: 3000.00
+Units -10%      | 450     | Profit: 3000.00
+Units +10%      | 550     | Profit: 3000.00
+Units +20%      | 600     | Profit: 3000.00
+
+RECOMMENDATIONS----------------------------------------
+Consider increasing price to improve margins.
